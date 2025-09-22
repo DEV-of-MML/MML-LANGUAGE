@@ -8,7 +8,7 @@ $commands = @("help","exit","reset-var","reset-console","opfl","p","mkd","wr","a
 function Run-MMLLine($line) {
     if ([string]::IsNullOrWhiteSpace($line)) { return }
 
-    # Þ?rhl?ri atla
+    # Ãž?rhl?ri atla
     if ($line.TrimStart().StartsWith("#") -or $line.TrimStart().StartsWith("**") -or $line.TrimStart().StartsWith("*")) { return }
 
     # --- Assignment: type name=value ---
